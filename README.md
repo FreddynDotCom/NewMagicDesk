@@ -133,7 +133,3 @@ Cada perfil contém o nome, os identificadores e nomes dos dispositivos de saíd
 
 - [Spectre.Console](https://spectreconsole.net/) — renderização de interface no terminal (tabelas, barras de progresso, markup colorido).
 - [AudioSwitcher.AudioApi.CoreAudio](https://github.com/xenolightning/AudioSwitcher) — interoperabilidade com a API de áudio do Windows.
-
-## Licença
-
-Não definida.
